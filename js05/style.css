@@ -1,0 +1,19 @@
+#botao{
+    background-color: black;
+    color: white;
+    font-size: 2em;
+    border-radius: 20px;
+    padding: 10px;
+    max-width: 260px;
+    cursor: pointer;
+    height: 220px;
+    text-align: center;
+    line-height: 220px;
+    display: block;
+    margin: auto;
+    margin-top: 300px;
+    
+}
+body{
+    background-color: black;
+}
